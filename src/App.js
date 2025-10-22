@@ -74,7 +74,7 @@ function App() {
   const handleTripSubmit = async (data) => {
     setLoading(true); // Show loader
     try {
-      const response = await fetch("http://localhost:8000/api/trip/generate/", {
+      const response = await fetch("https://spotter-ai-be-assignment-0lmb.onrender.com/api/trip/generate/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
